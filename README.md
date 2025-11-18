@@ -15,7 +15,7 @@ In preparation for success planning, the AVP of Lending is reviewing the lending
 ###
 <p align="center">
 Extracting, Sorting, and Limiting Data: <br/>
-<img width="203" alt="Image" src="https://github.com/user-attachments/assets/6890fef1-daa2-4d67-993e-a9b23dfb4a9f" />
+<img width="203" height="113" alt="Image" src="https://github.com/user-attachments/assets/74e0c286-7e07-4a37-a816-de2f3416786f" />
 <br />
 <br />
 
@@ -28,7 +28,7 @@ The AVP of Lending would like to now see Personal Loans approved between $10K to
 ###
 <p align="center">
 Extracting, Sorting, and Limiting Data: <br/>
-<img width="229" alt="Image" src="https://github.com/user-attachments/assets/8629967a-0a3b-47ae-bef9-822fced5d6ab" />
+<img width="229" height="116" alt="Image" src="https://github.com/user-attachments/assets/b30211c0-5048-46e3-9863-dc454bd7f18a" />
 <br />
 <br />
 
@@ -41,7 +41,7 @@ Finance is conducting research for our upcoming Fed stress test. They are asking
 ###
 <p align="center">
 Extracting, Sorting, Limiting Data, and Calculated Fields: <br/>
-<img width="290" alt="Image" src="https://github.com/user-attachments/assets/77479544-73f5-4b08-849c-de567d3c2af5" />
+<img width="229" height="116" alt="Image" src="https://github.com/user-attachments/assets/b30211c0-5048-46e3-9863-dc454bd7f18a" />
 <br />
 <br />
 
@@ -53,7 +53,7 @@ Samira, a regional branch manager, is evaluating interest impact on long-term mo
 ###
 <p align="center">
 Extracting, Sorting, Limiting Data, and Calculated Fields: <br/>
-<img width="341" alt="Image" src="https://github.com/user-attachments/assets/315e1489-1329-4377-ab27-8bd350cdea03" />
+<img width="574" height="205" alt="Image" src="https://github.com/user-attachments/assets/55c4f77a-c36b-4e60-85f1-f4693e4d6037" />
 <br />
 <br />
 
@@ -65,9 +65,22 @@ Maya in Customer Success is examining transaction risk around withdrawals. She�
 ###
 <p align="center">
 Extracting, Sorting, Limiting Data, and Calculated Fields: <br/>
-<img width="461" alt="Image" src="https://github.com/user-attachments/assets/19eb3650-e1f4-48b2-8a4d-03161ae1981e" />
+<img width="585" height="201" alt="Image" src="https://github.com/user-attachments/assets/08f77574-f586-4d82-8f1a-8ddc3a5a8fde" />
 <br />
 <br />
+
+<h2>SQL Project 6</h2>
+Maya in Customer Success is examining transaction risk around withdrawals. She’s looking for situations where a large withdrawal leaves the account with a negative balance greater than $500 — specifically when the remaining amount is lower than the withdrawal itself.
+<br />
+
+
+###
+<p align="center">
+testing <br/>
+<img width="585" height="201" alt="Image" src="https://github.com/user-attachments/assets/08f77574-f586-4d82-8f1a-8ddc3a5a8fde" />
+<br />
+<br />
+
 
 
 </p>
